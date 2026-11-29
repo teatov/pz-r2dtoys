@@ -18,4 +18,9 @@ module RRToys {
         mesh = PlushieDuke,
         scale = 0.2,
     }
+
+    model PlushiePadabanaModel {
+        mesh = PlushiePadabana,
+        scale = 0.2,
+    }
 }
