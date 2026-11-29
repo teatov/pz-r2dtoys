@@ -3,11 +3,11 @@ local function addAllItems()
     if not player then return end
 
     local inv = player:getInventory()
-    inv:AddItem("RRToys.TestBlorbo")
-    inv:AddItem("RRToys.PlushieBase")
-    inv:AddItem("RRToys.PlushieBabble")
-    inv:AddItem("RRToys.PlushieDuke")
-    inv:AddItem("RRToys.PlushiePadabana")
+    inv:AddItem("R2DToys.TestBlorbo")
+    inv:AddItem("R2DToys.PlushieBase")
+    inv:AddItem("R2DToys.PlushieBabble")
+    inv:AddItem("R2DToys.PlushieDuke")
+    inv:AddItem("R2DToys.PlushiePadabana")
 
     player:Say("toys get! :)")
 end

@@ -1,12 +1,12 @@
-module RRToys {
+module R2DToys {
     item TestBlorbo {
         EatType = EatSmall,
         HungerChange = -1,
         Icon = TestBlorbo,
         ItemType = base:food,
-        StaticModel = RRToys.TestBlorboModel,
+        StaticModel = R2DToys.TestBlorboModel,
         Weight = 1.0,
-        WorldStaticModel = RRToys.TestBlorboModel,
+        WorldStaticModel = R2DToys.TestBlorboModel,
     }
 
     item PlushieBase {
@@ -16,7 +16,7 @@ module RRToys {
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
         Weight = 1.0,
-        WorldStaticModel = RRToys.PlushieBaseModel,
+        WorldStaticModel = R2DToys.PlushieBaseModel,
     }
 
     item PlushieBabble {
@@ -26,7 +26,7 @@ module RRToys {
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
         Weight = 1.0,
-        WorldStaticModel = RRToys.PlushieBabbleModel,
+        WorldStaticModel = R2DToys.PlushieBabbleModel,
     }
 
     item PlushieDuke {
@@ -36,7 +36,7 @@ module RRToys {
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
         Weight = 1.0,
-        WorldStaticModel = RRToys.PlushieDukeModel,
+        WorldStaticModel = R2DToys.PlushieDukeModel,
     }
 
     item PlushiePadabana {
@@ -46,6 +46,6 @@ module RRToys {
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
         Weight = 1.0,
-        WorldStaticModel = RRToys.PlushiePadabanaModel,
+        WorldStaticModel = R2DToys.PlushiePadabanaModel,
     }
 }
