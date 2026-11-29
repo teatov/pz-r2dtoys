@@ -68,4 +68,14 @@ module R2DToys {
         Weight = 1.0,
         WorldStaticModel = R2DToys.PlushieRoxModel,
     }
+
+    item PlushieSophie {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieSophie,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = R2DToys.PlushieSophieModel,
+    }
 }
