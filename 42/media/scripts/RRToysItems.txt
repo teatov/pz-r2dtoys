@@ -28,4 +28,14 @@ module RRToys {
         Weight = 1.0,
         WorldStaticModel = RRToys.PlushieBabbleModel,
     }
+
+    item PlushieDuke {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieDuke,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = RRToys.PlushieDukeModel,
+    }
 }

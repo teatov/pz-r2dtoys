@@ -1,19 +1,21 @@
 module RRToys {
     model TestBlorboModel {
         mesh = TestBlorbo,
-        texture = TestBlorbo,
         scale = 0.2,
     }
 
     model PlushieBaseModel {
         mesh = PlushieBase,
-        texture = PlushieBase,
         scale = 0.2,
     }
 
     model PlushieBabbleModel {
         mesh = PlushieBabble,
-        texture = PlushieBabble,
+        scale = 0.2,
+    }
+
+    model PlushieDukeModel {
+        mesh = PlushieDuke,
         scale = 0.2,
     }
 }
