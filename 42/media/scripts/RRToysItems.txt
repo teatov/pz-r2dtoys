@@ -1,0 +1,21 @@
+module RRToys {
+    item TestBlorbo {
+        EatType = EatSmall,
+        HungerChange = -1,
+        Icon = TestBlorbo,
+        ItemType = base:food,
+        StaticModel = RRToys.TestBlorboModel,
+        Weight = 1.0,
+        WorldStaticModel = RRToys.TestBlorboModel,
+    }
+
+    item PlushieBase {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieBase,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = RRToys.PlushieBaseModel,
+    }
+}
