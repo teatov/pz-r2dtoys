@@ -10,4 +10,10 @@ module RRToys {
         texture = PlushieBase,
         scale = 0.2,
     }
+
+    model PlushieBabbleModel {
+        mesh = PlushieBabble,
+        texture = PlushieBabble,
+        scale = 0.2,
+    }
 }

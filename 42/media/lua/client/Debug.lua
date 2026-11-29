@@ -5,6 +5,7 @@ local function addAllItems()
     local inv = player:getInventory()
     inv:AddItem("RRToys.TestBlorbo")
     inv:AddItem("RRToys.PlushieBase")
+    inv:AddItem("RRToys.PlushieBabble")
 
     player:Say("toys get! :)")
 end

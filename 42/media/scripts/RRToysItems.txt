@@ -18,4 +18,14 @@ module RRToys {
         Weight = 1.0,
         WorldStaticModel = RRToys.PlushieBaseModel,
     }
+
+    item PlushieBabble {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieBabble,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = RRToys.PlushieBabbleModel,
+    }
 }
