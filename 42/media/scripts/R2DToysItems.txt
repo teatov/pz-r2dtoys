@@ -138,4 +138,14 @@ module R2DToys {
         Weight = 1.0,
         WorldStaticModel = R2DToys.PlushieRobbyModel,
     }
+
+    item PlushieMilkape {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieMilkape,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = R2DToys.PlushieMilkapeModel,
+    }
 }
