@@ -108,4 +108,14 @@ module R2DToys {
         Weight = 1.0,
         WorldStaticModel = R2DToys.PlushieRenobeeModel,
     }
+
+    item PlushieNormie {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieNormie,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = R2DToys.PlushieNormieModel,
+    }
 }
