@@ -58,4 +58,9 @@ module R2DToys {
         mesh = PlushieNormie,
         scale = 0.2,
     }
+
+    model PlushieTelosieModel {
+        mesh = PlushieTelosie,
+        scale = 0.2,
+    }
 }
