@@ -158,4 +158,14 @@ module R2DToys {
         Weight = 1.0,
         WorldStaticModel = R2DToys.PlushieHannahModel,
     }
+
+    item PlushieMatto {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieMatto,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 1.0,
+        WorldStaticModel = R2DToys.PlushieMattoModel,
+    }
 }
