@@ -88,4 +88,9 @@ module R2DToys {
         mesh = PlushieBuggle,
         scale = 0.2,
     }
+
+    model PlushieSopyModel {
+        mesh = PlushieSopy,
+        scale = 0.2,
+    }
 }
