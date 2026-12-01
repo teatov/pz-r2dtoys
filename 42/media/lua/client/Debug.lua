@@ -21,7 +21,8 @@ local function addAllItems()
     -- inv:AddItem("R2DToys.PlushieHannah")
     -- inv:AddItem("R2DToys.PlushieMatto")
     -- inv:AddItem("R2DToys.PlushieBuggle")
-    inv:AddItem("R2DToys.PlushieSopy")
+    -- inv:AddItem("R2DToys.PlushieSopy")
+    inv:AddItem("R2DToys.PlushieBeepers")
 
     player:Say("toys get! :)")
 end
