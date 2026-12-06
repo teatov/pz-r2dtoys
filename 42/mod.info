@@ -1,2 +1,7 @@
 name=R2DToys
 id=r2dtoys
+modversion=1.0
+author=Teatov
+description=Adding plushies of READY 2 DIE SMP participants
+poster=poster.png
+icon=icon.png
