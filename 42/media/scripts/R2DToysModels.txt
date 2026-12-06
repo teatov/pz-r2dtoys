@@ -168,4 +168,14 @@ module R2DToys {
         mesh = PlushieAusk,
         scale = 0.2,
     }
+
+    model PlushieSocksModel {
+        mesh = PlushieSocks,
+        scale = 0.2,
+    }
+
+    model PlushieArchModel {
+        mesh = PlushieArch,
+        scale = 0.2,
+    }
 }

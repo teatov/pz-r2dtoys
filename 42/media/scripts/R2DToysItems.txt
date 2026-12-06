@@ -338,4 +338,24 @@ module R2DToys {
         Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieAuskModel,
     }
+
+    item PlushieSocks {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieSocks,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 0.4,
+        WorldStaticModel = R2DToys.PlushieSocksModel,
+    }
+
+    item PlushieArch {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieArch,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 0.4,
+        WorldStaticModel = R2DToys.PlushieArchModel,
+    }
 }
