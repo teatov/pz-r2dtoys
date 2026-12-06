@@ -5,7 +5,7 @@ module R2DToys {
         Icon = TestBlorbo,
         ItemType = base:food,
         StaticModel = R2DToys.TestBlorboModel,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.TestBlorboModel,
     }
 
@@ -15,7 +15,7 @@ module R2DToys {
         Icon = PlushieBase,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieBaseModel,
     }
 
@@ -25,7 +25,7 @@ module R2DToys {
         Icon = PlushieBabble,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieBabbleModel,
     }
 
@@ -35,7 +35,7 @@ module R2DToys {
         Icon = PlushieDuke,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieDukeModel,
     }
 
@@ -45,7 +45,7 @@ module R2DToys {
         Icon = PlushiePadabana,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushiePadabanaModel,
     }
 
@@ -55,7 +55,7 @@ module R2DToys {
         Icon = PlushieEllie,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieEllieModel,
     }
 
@@ -65,7 +65,7 @@ module R2DToys {
         Icon = PlushieRox,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieRoxModel,
     }
 
@@ -75,7 +75,7 @@ module R2DToys {
         Icon = PlushieSophie,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieSophieModel,
     }
 
@@ -85,7 +85,7 @@ module R2DToys {
         Icon = PlushieCallie,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieCallieModel,
     }
 
@@ -95,7 +95,7 @@ module R2DToys {
         Icon = PlushieCine,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieCineModel,
     }
 
@@ -105,7 +105,7 @@ module R2DToys {
         Icon = PlushieRenobee,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieRenobeeModel,
     }
 
@@ -115,7 +115,7 @@ module R2DToys {
         Icon = PlushieNormie,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieNormieModel,
     }
 
@@ -125,7 +125,7 @@ module R2DToys {
         Icon = PlushieTelosie,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieTelosieModel,
     }
 
@@ -135,7 +135,7 @@ module R2DToys {
         Icon = PlushieRobby,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieRobbyModel,
     }
 
@@ -145,7 +145,7 @@ module R2DToys {
         Icon = PlushieMilkape,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieMilkapeModel,
     }
 
@@ -155,7 +155,7 @@ module R2DToys {
         Icon = PlushieHannah,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieHannahModel,
     }
 
@@ -165,7 +165,7 @@ module R2DToys {
         Icon = PlushieMatto,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieMattoModel,
     }
 
@@ -175,7 +175,7 @@ module R2DToys {
         Icon = PlushieBuggle,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieBuggleModel,
     }
 
@@ -185,7 +185,7 @@ module R2DToys {
         Icon = PlushieSopy,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieSopyModel,
     }
 
@@ -195,7 +195,7 @@ module R2DToys {
         Icon = PlushieBeepers,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieBeepersModel,
     }
 
@@ -205,7 +205,7 @@ module R2DToys {
         Icon = PlushieSerpy,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieSerpyModel,
     }
 
@@ -215,7 +215,7 @@ module R2DToys {
         Icon = PlushieSleet,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieSleetModel,
     }
 
@@ -225,7 +225,7 @@ module R2DToys {
         Icon = PlushieJax,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieJaxModel,
     }
 
@@ -235,7 +235,7 @@ module R2DToys {
         Icon = PlushieMar,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieMarModel,
     }
 
@@ -245,7 +245,7 @@ module R2DToys {
         Icon = PlushieDyvone,
         ItemType = base:normal,
         Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
-        Weight = 1.0,
+        Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieDyvoneModel,
     }
 }
