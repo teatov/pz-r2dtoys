@@ -288,4 +288,14 @@ module R2DToys {
         Weight = 0.4,
         WorldStaticModel = R2DToys.PlushieDevModel,
     }
+
+    item PlushieLavos {
+        DisplayCategory = Plushie,
+        FireFuelRatio = 0.25,
+        Icon = PlushieLavos,
+        ItemType = base:normal,
+        Tags = base:isfirefuel;base:isfiretinder;base:ismemento,
+        Weight = 0.4,
+        WorldStaticModel = R2DToys.PlushieLavosModel,
+    }
 }
