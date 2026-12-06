@@ -163,4 +163,9 @@ module R2DToys {
         mesh = PlushieDollip,
         scale = 0.2,
     }
+
+    model PlushieAuskModel {
+        mesh = PlushieAusk,
+        scale = 0.2,
+    }
 }
