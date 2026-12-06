@@ -138,4 +138,9 @@ module R2DToys {
         mesh = PlushieStar,
         scale = 0.2,
     }
+
+    model PlushieDevModel {
+        mesh = PlushieDev,
+        scale = 0.2,
+    }
 }
