@@ -7,175 +7,315 @@ module R2DToys {
     model PlushieBaseModel {
         mesh = PlushieBase,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieBabbleModel {
         mesh = PlushieBabble,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieDukeModel {
         mesh = PlushieDuke,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushiePadabanaModel {
         mesh = PlushiePadabana,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieEllieModel {
         mesh = PlushieEllie,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieRoxModel {
         mesh = PlushieRox,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieSophieModel {
         mesh = PlushieSophie,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieCallieModel {
         mesh = PlushieCallie,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieCineModel {
         mesh = PlushieCine,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieRenobeeModel {
         mesh = PlushieRenobee,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieNormieModel {
         mesh = PlushieNormie,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieTelosieModel {
         mesh = PlushieTelosie,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieRobbyModel {
         mesh = PlushieRobby,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieMilkapeModel {
         mesh = PlushieMilkape,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieHannahModel {
         mesh = PlushieHannah,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieMattoModel {
         mesh = PlushieMatto,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieBuggleModel {
         mesh = PlushieBuggle,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieSopyModel {
         mesh = PlushieSopy,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieBeepersModel {
         mesh = PlushieBeepers,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieSerpyModel {
         mesh = PlushieSerpy,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieSleetModel {
         mesh = PlushieSleet,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieJaxModel {
         mesh = PlushieJax,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieMarModel {
         mesh = PlushieMar,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieDyvoneModel {
         mesh = PlushieDyvone,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieNiftyModel {
         mesh = PlushieNifty,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieYocowModel {
         mesh = PlushieYocow,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieStarModel {
         mesh = PlushieStar,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieDevModel {
         mesh = PlushieDev,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieLavosModel {
         mesh = PlushieLavos,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieHollyModel {
         mesh = PlushieHolly,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieEmilyModel {
         mesh = PlushieEmily,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieDollipModel {
         mesh = PlushieDollip,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieAuskModel {
         mesh = PlushieAusk,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieSocksModel {
         mesh = PlushieSocks,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 
     model PlushieArchModel {
         mesh = PlushieArch,
         scale = 0.2,
+        attachment Bip01_Prop2 {
+            offset = 0.0200 -0.0491 0.0041,
+            rotate = 20.0000 -101.2284 20.0000,
+        }
     }
 }
