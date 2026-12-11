@@ -7,7 +7,7 @@ Roster: https://r2dsmp.neocities.org/roster
 
 ## Download
 
-Get the mod on the Steam Workshop: `[REDACTED]`
+Get the mod on the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3851932259
 
 Or get the release on GitHub: https://github.com/teatov/pz-r2dtoys/releases
 

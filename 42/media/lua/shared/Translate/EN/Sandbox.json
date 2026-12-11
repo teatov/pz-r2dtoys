@@ -1,0 +1,10 @@
+{
+    "Sandbox_R2DToys": "R2DToys",
+    "Sandbox_R2DToys_SpawnRate": "Plushie Spawn Rate Multiplier",
+    "Sandbox_R2DToys_SpawnRate_option1": "1x (default)",
+    "Sandbox_R2DToys_SpawnRate_option2": "0.5x",
+    "Sandbox_R2DToys_SpawnRate_option3": "0.25x",
+    "Sandbox_R2DToys_SpawnRate_option4": "2x",
+    "Sandbox_R2DToys_SpawnRate_option5": "4x",
+    "Sandbox_R2DToys_SpawnRate_option6": "0x (disabled)"
+}

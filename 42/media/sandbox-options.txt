@@ -1,0 +1,8 @@
+VERSION = 1,
+option R2DToys.SpawnRate = {
+	type = enum,
+	numValues = 6,
+	default = 1,
+	page = R2DToys,
+	translation = R2DToys_SpawnRate,
+}
