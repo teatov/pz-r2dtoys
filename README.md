@@ -12,4 +12,4 @@ Get the mod on the Steam Workshop: https://steamcommunity.com/sharedfiles/filede
 Or get the release on GitHub: https://github.com/teatov/pz-r2dtoys/releases
 
 Original Blender files for the models are freely available under CC BY-NC 4.0:
-https://github.com/teatov/pz-r2dtoys/releases/tag/v1.0
+https://github.com/teatov/pz-r2dtoys/releases/tag/v1.4

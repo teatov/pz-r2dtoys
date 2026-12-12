@@ -11,6 +11,6 @@ description=
 description=Compatible with Hug The Plushie!: https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610
 description=
 description=Source code available on GitHub: https://github.com/teatov/pz-r2dtoys/releases
-description=Original Blender files for the models are freely available under CC BY-NC 4.0: https://github.com/teatov/pz-r2dtoys/releases/tag/v1.0
+description=Original Blender files for the models are freely available under CC BY-NC 4.0: https://github.com/teatov/pz-r2dtoys/releases/tag/v1.4
 tags=Build 42;Items;Pop Culture;Silly/Fun
 visibility=public
