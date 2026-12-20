@@ -37,21 +37,6 @@ local itemNames = {
     "R2DToys.PlushieArch",
 }
 
-local distributionNames = {
-    "BedroomDresserChild",
-    "BedroomSidetableChild",
-    "CarnivalPrizes",
-    "CrateRandomJunk",
-    "CrateToys",
-    "DaycareCounter",
-    "DaycareDesk",
-    "DaycareShelves",
-    "GiftStoreToys",
-    "Gifts",
-    "GigamartToys",
-    "Hobbies",
-    "WardrobeChild",
-}
 
 local spawnRateMultipliers = {
     [1] = 1.00,
@@ -62,15 +47,7 @@ local spawnRateMultipliers = {
     [6] = 0.00,
 }
 
-local spawnRateOption = 1
-if SandboxVars and SandboxVars.R2DToys and SandboxVars.R2DToys.SpawnRate then
-    spawnRateOption = SandboxVars.R2DToys.SpawnRate
-end
-
-local spawnRateMultiplier = spawnRateMultipliers[spawnRateOption] or 1.0
-local spawnRate = 0.075
-
-if spawnRateMultiplier > 0 then
+function addDistributionItems(spawnRate, spawnRateMultiplier, distributionNames)
     for _, distributionName in pairs(distributionNames) do
         local distribution = ProceduralDistributions.list[distributionName]
         if distribution and distribution.items then
@@ -80,4 +57,34 @@ if spawnRateMultiplier > 0 then
             end
         end
     end
+end
+
+local spawnRateOption = 1
+if SandboxVars and SandboxVars.R2DToys and SandboxVars.R2DToys.SpawnRate then
+    spawnRateOption = SandboxVars.R2DToys.SpawnRate
+end
+
+local spawnRateMultiplier = spawnRateMultipliers[spawnRateOption] or 1.0
+
+if spawnRateMultiplier > 0 then
+    addDistributionItems(0.2, spawnRateMultiplier, {
+        "CarnivalPrizes",
+        "CrateToys",
+        "GiftStoreToys",
+        "Gifts",
+        "GigamartToys",
+    })
+    addDistributionItems(0.1, spawnRateMultiplier, {
+        "DaycareCounter",
+        "DaycareDesk",
+        "DaycareShelves",
+        "Hobbies",
+    })
+    addDistributionItems(0.05, spawnRateMultiplier, {
+        "BedroomDresserChild",
+        "BedroomSidetableChild",
+        "CrateRandomJunk",
+        "UniversityDesk_Therapy",
+        "WardrobeChild",
+    })
 end
