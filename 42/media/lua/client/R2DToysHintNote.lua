@@ -2,7 +2,7 @@ local NOTES = {
     ["R2DToys.ToysHintNote"] = "IGUI_R2DToys_ToysHintNote",
 }
 
-local WIDTH = 450
+local WIDTH = 750
 local PADDING = 10
 local BOTTOM_PAD = 16
 
@@ -62,7 +62,7 @@ local function readNote(item, _)
 
     layoutPanel(window)
     local th = window:titleBarHeight()
-    local maxInitialH = core:getScreenHeight() - 100
+    local maxInitialH = core:getScreenHeight() - 20
     window:setHeight(math.min(maxInitialH, panel:getScrollHeight() + th + PADDING + BOTTOM_PAD))
     window:setX((core:getScreenWidth() - WIDTH) / 2)
     window:setY((core:getScreenHeight() - window:getHeight()) / 2)

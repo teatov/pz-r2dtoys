@@ -57,6 +57,10 @@ local function placeInContainer(square, p)
     return false
 end
 
+local function placeOnGround(square, p)
+    return square:AddWorldInventoryItem(p.item, 0.5, 0.5, 0) ~= nil
+end
+
 local function isEntryEnabled(p)
     if not p.option then return true end
     local opts = SandboxVars and SandboxVars.R2DToys
@@ -75,7 +79,7 @@ local function onLoadGridsquare(square)
 
     for _, p in ipairs(list) do
         if p.z == square:getZ() and not md.placed[p.key] and isEntryEnabled(p) then
-            if placeInContainer(square, p) then
+            if placeInContainer(square, p) or placeOnGround(square, p) then
                 md.placed[p.key] = true
             else
                 print("[R2DToys] could not place " .. p.item .. " at " .. p.key)
