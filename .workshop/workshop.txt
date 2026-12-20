@@ -8,6 +8,8 @@ description=Roster: https://r2dsmp.neocities.org/roster
 description=
 description=Plushies have a low chance of spawning in toy stores, daycares, and child's storage spaces.
 description=
+description=There's a sandbox option to spawn a van with every single plushie somewhere on the map. It is disabled by default, and you can enable it if you don't want to hunt for the plushies yourself. You'll still have to find the van.
+description=
 description=Compatible with Hug The Plushie!: https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610
 description=
 description=Source code available on GitHub: https://github.com/teatov/pz-r2dtoys/releases
