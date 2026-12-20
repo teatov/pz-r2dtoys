@@ -8,5 +8,7 @@
     "Sandbox_R2DToys_SpawnRate_option5": "4x (least rare)",
     "Sandbox_R2DToys_SpawnRate_option6": "0x (disabled)",
     "Sandbox_R2DToys_EnableToysVan": "Spawn plushie van",
-    "Sandbox_R2DToys_EnableToysVan_tooltip": "If enabled, a wrecked van with every single plushie will spawn somewhere on the map."
+    "Sandbox_R2DToys_EnableToysVan_tooltip": "If enabled, a wrecked van with every single plushie will spawn somewhere on the map.",
+    "Sandbox_R2DToys_EnableFixedSpawns": "Additional fixed spawns",
+    "Sandbox_R2DToys_EnableFixedSpawns_tooltip": "Since plushie spawns are random, it might not be possible to collect all of them, as some might straight up not spawn. This option adds each plushie to unique fixed locations across the map, so at least one of every plushie is somewhere out there."
 }

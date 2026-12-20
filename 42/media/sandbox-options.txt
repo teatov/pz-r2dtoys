@@ -1,12 +1,18 @@
 VERSION = 1,
-option R2DToys.SpawnRate = {
+option R2DToys.SpawnRate {
 	type = enum,
 	numValues = 6,
 	default = 1,
 	page = R2DToys,
 	translation = R2DToys_SpawnRate,
 }
-option R2DToys.EnableToysVan = {
+option R2DToys.EnableFixedSpawns {
+    type = boolean,
+    default = true,
+    page = R2DToys,
+    translation = R2DToys_EnableFixedSpawns,
+}
+option R2DToys.EnableToysVan {
     type = boolean,
     default = false,
     page = R2DToys,
