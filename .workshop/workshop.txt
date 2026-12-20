@@ -7,8 +7,11 @@ description=About R2DSMP: https://www.youtube.com/watch?v=usZA_ue3J_w
 description=Roster: https://r2dsmp.neocities.org/roster
 description=
 description=Plushies have a low chance of spawning in toy stores, daycares, and child's storage spaces.
+description=By default, in addition to the usual random plushie distribution, one of each plushie is also added in different fixed locations across the map, to mitigate the chance of RNG not spawning some plushies at all. This can be disabled in the sandbox config.
 description=
-description=There's a sandbox option to spawn a van with every single plushie somewhere on the map. It is disabled by default, and you can enable it if you don't want to hunt for the plushies yourself and just want toys. You'll still have to find the van.
+description=If you want an extra challenge for yourself, you can disable the random spawn and keep the fixed locations only. If you want to go on a scavenger hunt, you can enable a special hint note in the sandbox config. It will list hints for all the fixed plushie locations. The note will be located in a trash bin next to a bench at a certain mixed-use general store in Riverside...
+description=
+description=Also there's a sandbox option to spawn a van with every single plushie somewhere on the map. It is disabled by default, and you can enable it if you don't want to hunt for the plushies yourself and just want toys. You'll still have to find the van.
 description=
 description=Compatible with Hug The Plushie!: https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610
 description=Also Compatible with KI5's '85 Chevrolet Step-Van https://steamcommunity.com/sharedfiles/filedetails/?id=3614034284 . That is, if you have it installed and enable the plushie van option, the KI5 van will spawn instead of the vanilla one.

@@ -12,5 +12,5 @@
     "Sandbox_R2DToys_EnableFixedSpawns": "Add fixed spawns",
     "Sandbox_R2DToys_EnableFixedSpawns_tooltip": "Since plushie spawns are random, it might not be possible to collect all of them, as some might straight up not spawn. This option adds each plushie to unique fixed locations across the map, so at least one of every plushie is somewhere out there.",
     "Sandbox_R2DToys_EnableHintNote": "Add hint note for the fixed spawns",
-    "Sandbox_R2DToys_EnableHintNote_tooltip": "If \"Add fixed spawns\" is enabled, spawns a note listing all the fixed plushie locations. If you set \"Plushie spawn rate multiplier\" to \"0x (disabled)\" and disable \"Spawn plushie van\", you can do a scavenger hunt for all the plushies following the note. The note is located in a garbage bin next to a bench at a certain mixed-use general store in Riverside..."
+    "Sandbox_R2DToys_EnableHintNote_tooltip": "If \"Add fixed spawns\" is enabled, spawns a note listing hints for all the fixed plushie locations. If you set \"Plushie spawn rate multiplier\" to \"0x (disabled)\" and disable \"Spawn plushie van\", you can do a scavenger hunt for all the plushies following the note. The note will be located in a trash bin next to a bench at a certain mixed-use general store in Riverside..."
 }
