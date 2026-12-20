@@ -3,8 +3,11 @@ require 'R2DToysConstants'
 -- intersection of KY-60 and Coalfield Road
 local VAN_X, VAN_Y = 3755, 8397
 
-local function fillPart(veh, partId, items)
-    local part = veh:getPartById(partId)
+local DOOR_IDS = { "DoorFrontLeft", "DoorFrontRight", "DoorRear" }
+local KEEP_INTACT = { TruckBed = true, GloveBox = true }
+
+local function fillPart(vehicle, partId, items)
+    local part = vehicle:getPartById(partId)
     local container = part and part:getItemContainer()
     if not container then
         print("[R2DToys] van missing container: " .. partId)
@@ -14,7 +17,9 @@ local function fillPart(veh, partId, items)
     for _, fullType in ipairs(items) do
         container:AddItem(fullType)
     end
+    vehicle:transmitPartItem(part)
 end
+
 
 local function spawnVan(square)
     if square:getX() ~= VAN_X or square:getY() ~= VAN_Y or square:getZ() ~= 0 then return end
@@ -30,11 +35,25 @@ local function spawnVan(square)
         return
     end
 
-    for _, id in ipairs({ "DoorFrontLeft", "DoorFrontRight", "DoorRear" }) do
+    for _, id in ipairs(DOOR_IDS) do
         local part = vehicle:getPartById(id)
         local door = part and part:getDoor()
-        if door then door:setLocked(false) end
+        if door then
+            door:setLocked(false)
+            vehicle:transmitPartDoor(part)
+        end
     end
+    vehicle:setTrunkLocked(false)
+
+    for i = 0, vehicle:getPartCount() - 1 do
+        local part = vehicle:getPartByIndex(i)
+        if part and not KEEP_INTACT[part:getId()] then
+            part:setCondition(0)
+            vehicle:transmitPartCondition(part)
+        end
+    end
+    vehicle:updatePartStats()
+    vehicle:updateDamageOverlayLater()
 
     fillPart(vehicle, "TruckBed", R2DTOYS_PLUSHIE_ITEM_NAMES)
 
@@ -45,4 +64,6 @@ local function spawnVan(square)
     fillPart(vehicle, "GloveBox", robbydudes)
 end
 
-Events.LoadGridsquare.Add(spawnVan)
+if not isClient() then
+    Events.LoadGridsquare.Add(spawnVan)
+end
