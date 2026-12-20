@@ -3,8 +3,8 @@ require 'R2DToysConstants'
 -- intersection of KY-60 and Coalfield Road
 local VAN_X, VAN_Y = 3755, 8397
 
-local DOOR_IDS = { "DoorFrontLeft", "DoorFrontRight", "DoorRear" }
-local KEEP_INTACT = { TruckBed = true, GloveBox = true }
+local DOOR_IDS = { "DoorFrontLeft", "DoorFrontRight", "DoorRear", "TrunkDoor" }
+local KEEP_INTACT = { TruckBed = true, GloveBox = true, STP85Trunk1 = true }
 
 local function fillPart(vehicle, partId, items)
     local part = vehicle:getPartById(partId)
@@ -29,7 +29,14 @@ local function spawnVan(square)
     if modData.spawned then return end
     modData.spawned = true
 
-    local vehicle = addVehicleDebug("R2DToys.StepVan_Toys", IsoDirections.N, 1, square)
+    local useKI5 = getActivatedMods():contains('85chevyStepVan')
+
+    local vehicleScriptName = "R2DToys.StepVan_Toys"
+    if useKI5 then
+        vehicleScriptName = "R2DToys.85chevyStepVanToys"
+    end
+
+    local vehicle = addVehicleDebug(vehicleScriptName, IsoDirections.N, 1, square)
     if not vehicle then
         modData.spawned = nil
         return
@@ -55,10 +62,15 @@ local function spawnVan(square)
     vehicle:updatePartStats()
     vehicle:updateDamageOverlayLater()
 
-    fillPart(vehicle, "TruckBed", R2DTOYS_PLUSHIE_ITEM_NAMES)
+    local trunkPartId = "TruckBed"
+    if useKI5 then
+        trunkPartId = "STP85Trunk1"
+    end
+
+    fillPart(vehicle, trunkPartId, R2DTOYS_PLUSHIE_ITEM_NAMES)
 
     local robbydudes = {}
-    for _ = 1, 25 do
+    for _ = 1, 17 do
         table.insert(robbydudes, "R2DToys.PlushieRobby")
     end
     fillPart(vehicle, "GloveBox", robbydudes)

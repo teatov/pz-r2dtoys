@@ -1,0 +1,9 @@
+module R2DToys {
+    vehicle 85chevyStepVanToys {
+		template! = 85chevyStepVanStock,
+
+		skin {
+			texture = Vehicle_StepVan_Toys_KI5,
+		}
+	}
+}
