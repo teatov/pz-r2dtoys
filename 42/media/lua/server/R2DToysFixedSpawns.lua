@@ -1,4 +1,5 @@
 R2DTOYS_FIXED_PLACEMENTS = {
+    { item = "R2DToys.ToysHintNote",    x = 5898,  y = 5394,  z = 0,   container = "bin",              option = "EnableHintNote" },
     { item = "R2DToys.PlushieDuke",     x = 5898,  y = 5394,  z = 0,   container = "bin" },
     { item = "R2DToys.PlushieCine",     x = 5765,  y = 5269,  z = 0,   container = "dresser" },
     { item = "R2DToys.PlushieRox",      x = 6292,  y = 5476,  z = 0,   container = "dresser" },
@@ -56,6 +57,12 @@ local function placeInContainer(square, p)
     return false
 end
 
+local function isEntryEnabled(p)
+    if not p.option then return true end
+    local opts = SandboxVars and SandboxVars.R2DToys
+    return opts ~= nil and opts[p.option] == true
+end
+
 local function onLoadGridsquare(square)
     local ys = index[square:getX()]
     local list = ys and ys[square:getY()]
@@ -67,7 +74,7 @@ local function onLoadGridsquare(square)
     md.placed = md.placed or {}
 
     for _, p in ipairs(list) do
-        if p.z == square:getZ() and not md.placed[p.key] then
+        if p.z == square:getZ() and not md.placed[p.key] and isEntryEnabled(p) then
             if placeInContainer(square, p) then
                 md.placed[p.key] = true
             else

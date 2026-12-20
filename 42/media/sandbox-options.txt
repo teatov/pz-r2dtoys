@@ -18,3 +18,10 @@ option R2DToys.EnableToysVan {
     page = R2DToys,
     translation = R2DToys_EnableToysVan,
 }
+option R2DToys.EnableHintNote
+{
+    type = boolean,
+    default = false,
+    page = R2DToys,
+    translation = R2DToys_EnableHintNote,
+}

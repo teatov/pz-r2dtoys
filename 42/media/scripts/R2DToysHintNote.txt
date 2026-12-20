@@ -1,0 +1,8 @@
+module R2DToys {
+    item ToysHintNote {
+        DisplayName = A Note About Toys,
+        Type = Normal,
+        Icon = Note2,
+        Weight = 0.01,
+    }
+}
