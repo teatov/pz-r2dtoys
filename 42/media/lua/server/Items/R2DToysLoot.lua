@@ -40,6 +40,7 @@ local itemNames = {
 local distributionNames = {
     "BedroomDresserChild",
     "BedroomSidetableChild",
+    "CarnivalPrizes",
     "CrateRandomJunk",
     "CrateToys",
     "DaycareCounter",
@@ -49,6 +50,7 @@ local distributionNames = {
     "Gifts",
     "GigamartToys",
     "Hobbies",
+    "WardrobeChild",
 }
 
 local spawnRateMultipliers = {
@@ -66,7 +68,7 @@ if SandboxVars and SandboxVars.R2DToys and SandboxVars.R2DToys.SpawnRate then
 end
 
 local spawnRateMultiplier = spawnRateMultipliers[spawnRateOption] or 1.0
-local spawnRate = 0.1
+local spawnRate = 0.075
 
 if spawnRateMultiplier > 0 then
     for _, distributionName in pairs(distributionNames) do
