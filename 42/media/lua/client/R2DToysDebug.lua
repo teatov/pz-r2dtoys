@@ -24,4 +24,4 @@ local function findContainers(key)
         square:getX(), square:getY(), square:getZ(), container:getType()))
 end
 
-Events.OnKeyPressed.Add(findContainers)
+-- Events.OnKeyPressed.Add(findContainers)
