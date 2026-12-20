@@ -2,30 +2,72 @@ local NOTES = {
     ["R2DToys.ToysHintNote"] = "IGUI_R2DToys_ToysHintNote",
 }
 
-local MIN_H, MAX_H = 120, 600
 local WIDTH = 450
+local PADDING = 10
+local BOTTOM_PAD = 16
 
-local function readNote(item, playerNum)
+local openWindow = nil
+
+---@class R2DToysNoteWindow : ISCollapsableWindow
+---@field notePanel ISRichTextPanel
+---@field lastLayoutW number?
+---@field lastLayoutH number?
+
+
+---@param window R2DToysNoteWindow
+local function layoutPanel(window)
+    local panel = window.notePanel
+    local th = window:titleBarHeight()
+    local w = window:getWidth() - PADDING * 2
+    local h = window:getHeight() - th - PADDING - BOTTOM_PAD
+    if w < 1 or h < 1 then return end
+    if w == window.lastLayoutW and h == window.lastLayoutH then return end
+    window.lastLayoutW, window.lastLayoutH = w, h
+
+    panel:setX(PADDING)
+    panel:setY(th + PADDING)
+    panel:setWidth(w)
+    panel:setHeight(h)
+    panel:paginate()
+end
+
+local function readNote(item, _)
+    if openWindow then
+        openWindow:close()
+        openWindow = nil
+    end
+
     local text = getText(NOTES[item:getFullType()], {})
     local core = getCore()
 
-    local modal = ISModalRichText:new(0, 0, WIDTH, MAX_H, text, false, nil, nil, playerNum)
-    modal:initialise()
-    modal:addToUIManager()
+    local window = ISCollapsableWindow:new(0, 0, WIDTH, 300) --[[@as R2DToysNoteWindow]]
+    window:initialise()
+    window.title = item:getDisplayName()
+    window.resizable = true
+    window:addToUIManager()
 
-    local panel = modal.chatText
-    if panel then
-        local extra = modal:getHeight() - panel:getHeight()
+    local panel = ISRichTextPanel:new(0, 0, 10, 10)
+    panel:initialise()
+    panel.autosetheight = false
+    panel.clip = true
+    panel:setText(text)
+    window:addChild(panel)
+    panel:addScrollBars()
+    window.notePanel = panel
 
-        panel:paginate()
-        local contentH = panel:getScrollHeight()
-
-        local h = math.min(MAX_H, math.max(MIN_H, contentH + extra))
-        modal:setHeight(h)
-        panel:setHeight(h - extra)
-        modal:setX((core:getScreenWidth() - WIDTH) / 2)
-        modal:setY((core:getScreenHeight() - h) / 2)
+    function window:prerender()
+        ISCollapsableWindow.prerender(self)
+        layoutPanel(self)
     end
+
+    layoutPanel(window)
+    local th = window:titleBarHeight()
+    local maxInitialH = core:getScreenHeight() - 100
+    window:setHeight(math.min(maxInitialH, panel:getScrollHeight() + th + PADDING + BOTTOM_PAD))
+    window:setX((core:getScreenWidth() - WIDTH) / 2)
+    window:setY((core:getScreenHeight() - window:getHeight()) / 2)
+
+    openWindow = window
 end
 
 Events.OnFillInventoryObjectContextMenu.Add(function(playerNum, context, items)
