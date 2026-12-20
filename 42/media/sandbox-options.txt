@@ -6,3 +6,9 @@ option R2DToys.SpawnRate = {
 	page = R2DToys,
 	translation = R2DToys_SpawnRate,
 }
+option R2DToys.EnableToysVan = {
+    type = boolean,
+    default = false,
+    page = R2DToys,
+    translation = R2DToys_EnableToysVan,
+}
