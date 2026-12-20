@@ -1,6 +1,6 @@
 If you're fully convinced that you have what it takes to collect all 34 Plushies, this list can aid you in your searches.
 You might want a notepad to help keep track of everything.
-These locations are sorted by distance. From just next door, to the most faraway cornets of Knox County.
+These locations are sorted by distance. From just next door, to the most faraway corners of Knox County.
 
 1. In the same trash bin where you found this note.(duke)
 2. In a dresser inside a house on Fern Road in Riverside.(cine)
@@ -45,6 +45,6 @@ These locations are sorted by distance. From just next door, to the most faraway
 31. In a sidetable inside a house on the KY-79 in Irvington.(telosie)
 32. In a dressing table inside the same house on the KY-79 in Irvington.(milkape)
 
-33. In a cardboard box at the end of the deepest cave at the most secret facility in Hog Wallow Forest.(holly)
+33. In a cardboard box at the end of the deepest cave at the top secret facility in Hog Wallow Forest.(holly)
 
 34. In a trash bin inside the restroom near the Clark Memorial Bridge in Lousville.(dyvone)
