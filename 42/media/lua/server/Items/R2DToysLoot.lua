@@ -10,40 +10,44 @@ local spawnRateMultipliers = {
     [6] = 0.00,
 }
 
-local function addDistributionItems(spawnRate, spawnRateMultiplier, distributionNames)
-    for _, distributionName in pairs(distributionNames) do
-        local distribution = ProceduralDistributions.list[distributionName]
-        if distribution and distribution.items then
-            for _, itemName in pairs(R2DTOYS_PLUSHIE_ITEM_NAMES) do
-                table.insert(distribution.items, itemName)
-                table.insert(distribution.items, spawnRate * spawnRateMultiplier)
+local applied = false
+
+local function addDistributionItems(weight, multiplier, distributionNames)
+    for _, name in ipairs(distributionNames) do
+        local dist = ProceduralDistributions.list[name]
+        if dist and dist.items then
+            for _, itemName in ipairs(R2DTOYS_PLUSHIE_ITEM_NAMES) do
+                table.insert(dist.items, itemName)
+                table.insert(dist.items, weight * multiplier)
             end
+        else
+            print("[R2DToys] distribution not found: " .. name)
         end
     end
 end
 
-local spawnRateOption = 1
-if SandboxVars and SandboxVars.R2DToys and SandboxVars.R2DToys.SpawnRate then
-    spawnRateOption = SandboxVars.R2DToys.SpawnRate
-end
+local function applyDistributions()
+    if applied then return end
+    applied = true
 
-local spawnRateMultiplier = spawnRateMultipliers[spawnRateOption] or 1.0
+    local option = SandboxVars and SandboxVars.R2DToys and SandboxVars.R2DToys.SpawnRate or 1
+    local multiplier = spawnRateMultipliers[option] or 1.0
+    if multiplier <= 0 then return end
 
-if spawnRateMultiplier > 0 then
-    addDistributionItems(0.2, spawnRateMultiplier, {
+    addDistributionItems(0.2, multiplier, {
         "CarnivalPrizes",
         "CrateToys",
         "GiftStoreToys",
         "Gifts",
         "GigamartToys",
     })
-    addDistributionItems(0.1, spawnRateMultiplier, {
+    addDistributionItems(0.1, multiplier, {
         "DaycareCounter",
         "DaycareDesk",
         "DaycareShelves",
         "Hobbies",
     })
-    addDistributionItems(0.05, spawnRateMultiplier, {
+    addDistributionItems(0.05, multiplier, {
         "BedroomDresserChild",
         "BedroomSidetableChild",
         "CrateRandomJunk",
@@ -51,3 +55,5 @@ if spawnRateMultiplier > 0 then
         "WardrobeChild",
     })
 end
+
+Events.OnPreDistributionMerge.Add(applyDistributions)

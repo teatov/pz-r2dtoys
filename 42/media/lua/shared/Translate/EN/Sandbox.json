@@ -1,12 +1,12 @@
 {
     "Sandbox_R2DToys": "R2DToys",
     "Sandbox_R2DToys_SpawnRate": "Plushie spawn rate multiplier",
-    "Sandbox_R2DToys_SpawnRate_option1": "1x (default, quite rare)",
+    "Sandbox_R2DToys_SpawnRate_option1": "1x (default, rare)",
     "Sandbox_R2DToys_SpawnRate_option2": "0.5x (even rarer)",
     "Sandbox_R2DToys_SpawnRate_option3": "0.25x (rarest)",
     "Sandbox_R2DToys_SpawnRate_option4": "2x (a bit less rare)",
     "Sandbox_R2DToys_SpawnRate_option5": "4x (least rare)",
     "Sandbox_R2DToys_SpawnRate_option6": "0x (disabled)",
     "Sandbox_R2DToys_EnableToysVan": "Spawn plushie van",
-    "Sandbox_R2DToys_EnableToysVan_tooltip": "If enabled, a wrecked van with every single plushie will spawn at the intersection of KY-60 and Coalfield Road."
+    "Sandbox_R2DToys_EnableToysVan_tooltip": "If enabled, a wrecked van with every single plushie will spawn somewhere on the map."
 }

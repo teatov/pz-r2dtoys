@@ -1,5 +1,6 @@
 require 'R2DToysConstants'
 
+-- intersection of KY-60 and Coalfield Road
 local VAN_X, VAN_Y = 3755, 8397
 
 local function fillPart(veh, partId, items)
@@ -38,7 +39,7 @@ local function spawnVan(square)
     fillPart(vehicle, "TruckBed", R2DTOYS_PLUSHIE_ITEM_NAMES)
 
     local robbydudes = {}
-    for _ = 1, 26 do
+    for _ = 1, 25 do
         table.insert(robbydudes, "R2DToys.PlushieRobby")
     end
     fillPart(vehicle, "GloveBox", robbydudes)
