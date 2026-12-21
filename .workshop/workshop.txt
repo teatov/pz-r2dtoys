@@ -19,6 +19,6 @@ description=Compatible with Hug The Plushie!: https://steamcommunity.com/sharedf
 description=Also Compatible with KI5's '85 Chevrolet Step-Van https://steamcommunity.com/sharedfiles/filedetails/?id=3614034284 . That is, if you have it installed and enable the plushie van option, the KI5 van will spawn instead of the vanilla one.
 description=
 description=Source code available on GitHub: https://github.com/teatov/pz-r2dtoys
-description=Original Blender files for the models are freely available under CC BY-NC 4.0: https://github.com/teatov/pz-r2dtoys/releases/tag/v1.4
+description=Original Blender files for the models are freely available under CC BY-NC 4.0: https://github.com/teatov/pz-r2dtoys/releases/tag/art-files
 tags=Build 42;Items;Pop Culture;Silly/Fun
 visibility=public
