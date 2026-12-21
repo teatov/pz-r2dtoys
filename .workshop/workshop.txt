@@ -11,6 +11,8 @@ description=By default, in addition to the usual random plushie distribution, on
 description=
 description=If you want an extra challenge for yourself, you can disable the random spawn and keep the fixed locations only. If you want to go on a scavenger hunt, you can enable a special hint note in the sandbox config. It will list hints for all the fixed plushie locations. The note will be located in a trash bin next to a bench at a certain mixed-use general store in Riverside...
 description=
+description=And yeah please send any feedback if you actually play it, I literally don't even know if it's fun or not!
+description=
 description=Also there's a sandbox option to spawn a van with every single plushie somewhere on the map. It is disabled by default, and you can enable it if you don't want to hunt for the plushies yourself and just want toys. You'll still have to find the van.
 description=
 description=Compatible with Hug The Plushie!: https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610
