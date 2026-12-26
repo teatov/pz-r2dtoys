@@ -34,20 +34,20 @@ local function applyDistributions()
     local multiplier = spawnRateMultipliers[option] or 1.0
     if multiplier <= 0 then return end
 
-    addDistributionItems(0.2, multiplier, {
+    addDistributionItems(0.1, multiplier, {
         "CarnivalPrizes",
         "CrateToys",
         "GiftStoreToys",
         "Gifts",
         "GigamartToys",
     })
-    addDistributionItems(0.1, multiplier, {
+    addDistributionItems(0.05, multiplier, {
         "DaycareCounter",
         "DaycareDesk",
         "DaycareShelves",
         "Hobbies",
     })
-    addDistributionItems(0.05, multiplier, {
+    addDistributionItems(0.01, multiplier, {
         "BedroomDresserChild",
         "BedroomSidetableChild",
         "CrateRandomJunk",
